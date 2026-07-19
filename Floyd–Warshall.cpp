@@ -8,7 +8,7 @@ void floydWarshall(vector<vector<int>> &dist, int n) {
 
             for (int j = 0; j < n; j++) {
 
-                st[i][k] == INF || dist[k][j] == INF)
+                dist[i][k] == INF || dist[k][j] == INF)
                     continue;
 
                 
